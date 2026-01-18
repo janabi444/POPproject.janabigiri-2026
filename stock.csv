@@ -1,0 +1,4 @@
+type,stock_code,quantity,price,brand
+StockItem,w101,2,10000.0,
+NavSys,w102,10,100000.0,tesla
+StockItem,w103,2,350.0,
